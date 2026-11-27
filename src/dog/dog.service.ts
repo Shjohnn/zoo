@@ -9,4 +9,8 @@ export class DogService {
     public introduce():string {
         return "Im rex !"
     }
+
+    public modifyDetail():string{
+        return "Succesfully modified"
+    }
 }
